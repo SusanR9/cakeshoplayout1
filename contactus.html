@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="cakeshop.css">
+</head>
+
+<body>
+    <div class="topbar">
+        Welcome To Our Shop.Kindly Note,Currently We Delivery To All Location!. Thank You For Your Love And Support.
+    </div>
+    <div class="bn">
+        <div class="nav-bar" style="padding-top:-1%; padding-left: 10%;">
+            <img src="cake-logo.jpg" alt="..." style="width:100px;margin-left:-10%;">
+            <a class="navitem" href="Product.html"
+                style="color: black; text-decoration: none;padding-left: 5%;"><b>PRODUCTS</b></a>
+            <a href="aboutus.html" style="color: black;text-decoration: none;padding-left: 5%;"><b>ABOUT US</b></a>
+            <a href="cakelist.html" style="color: black;text-decoration: none;padding-left: 5%;"><b>SPECIAL
+                    CAKES</b></a>
+            <a href="snacks.html" style="color: black;text-decoration: none;padding-left: 5%;"><b>SNACKS</b></a>
+            <a href="contactus.html" style="color: black;text-decoration: none;padding-left: 5%;"><b>CONTACT US</b></a>
+
+
+            <div class="search-bar"
+                style="margin-left:70%; width: 17%; margin-top: -4%; justify-content: center; height: 80px;">
+                <input type="text" placeholder="Search"
+                    style="background-color: white; font-size: large; border-radius:10px;margin-top:-80%;">
+                <i class="bi bi-search "
+                    style="font-size:large;margin-left: -20%; background-color: white;color: gray;"></i>
+            </div>
+            <div class="icon" style="margin-top: -7%;">
+                <a i class="bi bi-person-circle" href="Login.html"
+                    style="font-size:large;margin-left: 90%; color: rgb(0, 0, 0); "></i></a>
+            </div>
+            <div class="icons" style="margin-top:-2%;">
+                <a i class="bi bi-cart-plus-fill" href="cart.html"
+                    style="font-size:large;margin-left: 94%; color: rgb(0, 0, 0); "></i></a>
+            </div>
+        </div>
+    <div>
+        <h4 style=" text-align: center; padding-top:2%;">Contact Us<br>
+            <i class="bi bi-diamond-fill" style="color: #895129;">
+                <hr
+                    style="height:2px;border-width:2px;color:#3b1c06;background-color:#462005;width:190px;margin-left:35%;margin-top:-1%;">
+                <hr
+                    style="height:2px;border-width:2px;color:#3b1c06;background-color:#462005;width:190px;margin-left:51%;margin-top:-19px;">
+            </i>
+        </h4>
+        <br>
+        <h5 style="text-align: center;">We Would Love To Hear From You.Share Your Thoughts And Queries With Us!</h5><br><br>
+
+<div class="contactform" style="margin-left:7%;">
+        <form class="row g-3 needs-validation" novalidate>
+  <div class="col-md-2">
+    <label for="validationCustom01" class="form-label">Name</label>
+    <input type="text" class="form-control" id="validationCustom01" required style="background-color:#F9E9BE;border-color:#895129;">
+    <div class="valid-feedback">
+      Looks good!
+    </div>
+  </div>
+<div class="col-md-2">
+    <label for="validationCustom02" class="form-label">Contact No</label>
+    <input type="phone" class="form-control" id="validationCustom02" maxlength="10" required style="width:230px;background-color:#F9E9BE;border-color:#895129;">
+  </div>
+</form><br>
+
+  <form class="row  needs-validation" novalidate><br>
+    <div class="col-md-2">
+    <label for="inputEmail3" class="col-sm-2 col-form-label">Email</label>
+    <div class="col-sm-12">
+      <input type="email" class="form-control" id="inputEmail3" style="background-color:#F9E9BE;border-color:#895129;">
+    </div>
+  </div>
+  
+  <div class="col-md-2">
+    <label for="validationCustom03" class="form-label">City</label>
+    <input type="text" class="form-control" id="validationCustom03" required style="width:125%;background-color:#F9E9BE;border-color:#895129;">
+    <div class="invalid-feedback">
+      Please provide a valid city.
+    </div>
+  </div><br><br>
+
+
+  <div class="mb-2">
+    <label for="validationCustom01" class="form-label">Subject</label>
+    <input type="text" class="form-control" id="validationCustomsub" required   style="width:36%;background-color:#F9E9BE;border-color:#895129;">
+    <div class="valid-feedback">
+      Looks good!
+    </div>
+  </div>
+
+<div class="mb-2">
+    <label for="validationTextarea" class="form-label">Message</label>
+    <textarea class="form-control" id="validationTextarea"  required style="width:445px;height:100px;background-color:#F9E9BE;border-color:#895129;"></textarea>
+    <div class="invalid-feedback">
+      Please enter a message in the textarea.
+    </div>
+  </div><br><br>
+
+  <div class="mb-2">
+      <label for="file" class="form-label"style=>Attach File</label>
+    <input type="file" class="form-control" aria-label="file example" required style="width:450px;background-color:#F9E9BE;border-color:#895129; ">
+    <div class="invalid-feedback">Example invalid form file feedback</div>
+  </div>  <br><br><br>
+ 
+  <h6>Note:We Accept File Size Up to 1mb And In A Jpeg,Png Or Pdf Format.</h6><br><br>
+  <div class="col-10">
+    <button class="btn btn-primary" type="submit" style="margin-left:14%;background-color: rgb(108, 131, 33)">Submit form</button>
+  </div>  </div>   </div>
+</form>
+</div>
+
+<div class="vl" style="margin-left:%;background-color: #F9E9BE;margin-top: 5%;"></div>
+
+<div class="contactf" style="padding-left: 65%; margin-top: -75%;">
+<h3>Shino Cake Private Limited</h3>
+<h5>RegisteredAddress:</h5>
+<h6>32/33 A, Deonar Villiage Road,Opp.Metal Box</h6>
+<h6>Company, Govandi East,</h6>
+<h6>Mumbai-400088,
+</h6>
+<h6>Maharashtra,India</h6>
+<br>
+
+<h5>Grievance & Nodal offer:</h5>
+<h6>Ms.Simantini Budukh,</h6>
+<h6>General Counsel & Company Secretary</h6>
+<br>
+
+<h5>Contact Details:</h5><br>
+
+<h5><i class="bi bi-telephone-fill"></i>  +91 8879438031</h5><br>
+<h5><i class="bi bi-envelope-fill"></i>    info@cakeshop.com</h5>
+</div>
+
+</body>
+</html>
